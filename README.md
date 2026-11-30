@@ -1,5 +1,5 @@
 ````markdown
-# Simulador de Mercado de Ações
+# Simulador de Mercado de Ações 
 
 Um simulador de mercado de ações desenvolvido para a web com React e Vite. O usuário inicia com um saldo de **US$ 1.000** e pode comprar e vender ações de quatro empresas simuladas, cujos preços variam ao longo do tempo. A aplicação também registra todas as transações e acompanha o lucro/prejuízo (P/L) realizado.
 
@@ -18,12 +18,7 @@ Um simulador de mercado de ações desenvolvido para a web com React e Vite. O u
 - Vite
 - CSS
 
-## Como Executar
+## Live demo
+https://clinquant-belekoy-fe0c3e.netlify.app/
 
-```bash
-npm install
-npm run dev
-```
-
-Após iniciar o projeto, abra a URL local exibida no terminal para acessar a aplicação.
 ````
